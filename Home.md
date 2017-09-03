@@ -3,7 +3,7 @@
 Présenter et éditer un message DSN sous une forme arborescente, soit depuis un fichier texte, soit depuis la base de données. Détection des erreurs de structure.
 Outillage utilisé en interne dans le projet DSN de Cegedim, mais développé à titre personnel.
 
-<blink>En cours de développement</blink>
+En cours de développement
 
 * Application Java Swing.
 * SQL JDBC, Jaxb
