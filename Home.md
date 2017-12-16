@@ -8,11 +8,11 @@ En cours de développement
 
 Site professionnel: http://www.tsadeo.fr/realisdsntotree.html
 
-* Application Java Swing.
+* Application Java 8 Swing.
 * SQL JDBC, Jaxb, Pdfbox
 * Application standalone. 
 
-![snapshot](http://www.tsadeo.fr/snapshot/DsnToTree2.JPG)
+![snapshot](http://www.tsadeo.fr/snapshot/DsnToTree.JPG)
 
 
 
