@@ -4,9 +4,8 @@ Présenter et éditer un message DSN sous une forme arborescente, soit depuis un
 
 Outillage utilisé en interne dans le projet DSN de Cegedim, mais développé à titre personnel.
 
-En cours de développement
 
-Site professionnel: http://www.tsadeo.fr/realisdsntotree.html
+Site professionnel: http://www.tsadeo.fr
 
 * Application Java 8 Swing.
 * SQL JDBC, Jaxb, Pdfbox
